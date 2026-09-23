@@ -20,6 +20,7 @@ Requires Contao 5.3 or newer.
 
 File manager → edit an image or video → **AI label**
 
+![The AI label fields in the file manager](docs/backend.png)
 
 | Field       | Values                                                                      |
 |-------------|-----------------------------------------------------------------------------|
