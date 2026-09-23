@@ -80,9 +80,3 @@ contao_ai_label:
 ```
 
 To replace the markup, extend `AiLabelRenderer` and point the service at your class.
-
-## Migrating agorum-basic / muenster-basic
-
-`tl_files.aiGenerated = 1` is migrated to `aiLabel = generated`. Afterwards remove the
-project's own field, `AiLabel` classes, `{{ai_label}}` calls in the templates and the
-`.ai-label` CSS, otherwise labels show up twice.
