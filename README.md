@@ -5,6 +5,8 @@ Marks AI generated or edited images and videos in the frontend (EU AI Act, Art. 
 The label is set once per file in the file manager and then appears everywhere the file is
 used, without changes to the templates.
 
+![Labels on a hero image, teaser cards and a video](docs/example.png)
+
 ## Installation
 
 ```bash
@@ -17,6 +19,7 @@ Requires Contao 5.3 or newer.
 ## Usage
 
 File manager → edit an image or video → **AI label**
+
 
 | Field       | Values                                                                      |
 |-------------|-----------------------------------------------------------------------------|
