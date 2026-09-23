@@ -5,8 +5,8 @@
     "type": "contao-bundle",
     "authors": [
         {
-            "name": "von Helden und Gestalten",
-            "homepage": "https://vonheldenundgestalten.de"
+            "name": "VHUG Technologies OÜ",
+            "homepage": "https://www.vhug.tech"
         }
     ],
     "require": {
