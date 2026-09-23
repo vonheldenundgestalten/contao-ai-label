@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+    <file datatype="php" original="contao/languages/de/tl_files.php" source-language="en" target-language="de">
+        <body>
+            <trans-unit id="tl_files.ai_label_legend">
+                <source>AI label</source>
+                <target>KI-Kennzeichnung</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabel.0">
+                <source>AI label</source>
+                <target>KI-Kennzeichnung</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabel.1">
+                <source>Marks the file as created or edited with AI. The label is shown everywhere the file is used in the frontend.</source>
+                <target>Kennzeichnet die Datei als mit KI erstellt oder bearbeitet. Das Label wird überall angezeigt, wo die Datei im Frontend verwendet wird.</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelTypes.ai">
+                <source>AI</source>
+                <target>KI</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelTypes.generated">
+                <source>AI generated</source>
+                <target>KI-generiert</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelTypes.modified">
+                <source>AI modified</source>
+                <target>KI-bearbeitet</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyle.0">
+                <source>Label style</source>
+                <target>Label-Stil</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyle.1">
+                <source>Leave empty to use the default style of the website.</source>
+                <target>Leer lassen, um den Standard-Stil der Website zu verwenden.</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyles.black">
+                <source>Black</source>
+                <target>Schwarz</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyles.black_transparent">
+                <source>Black, transparent background</source>
+                <target>Schwarz, transparenter Hintergrund</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyles.white">
+                <source>White</source>
+                <target>Weiß</target>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyles.white_transparent">
+                <source>White, transparent background</source>
+                <target>Weiß, transparenter Hintergrund</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

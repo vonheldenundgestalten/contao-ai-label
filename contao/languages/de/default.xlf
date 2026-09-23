@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+    <file datatype="php" original="contao/languages/de/default.php" source-language="en" target-language="de">
+        <body>
+            <trans-unit id="MSC.aiLabel.ai">
+                <source>Created with AI</source>
+                <target>Mit KI erstellt</target>
+            </trans-unit>
+            <trans-unit id="MSC.aiLabel.generated">
+                <source>AI generated</source>
+                <target>KI-generiert</target>
+            </trans-unit>
+            <trans-unit id="MSC.aiLabel.modified">
+                <source>AI modified</source>
+                <target>Mit KI bearbeitet</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

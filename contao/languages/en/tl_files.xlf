@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+    <file datatype="php" original="contao/languages/en/tl_files.php" source-language="en">
+        <body>
+            <trans-unit id="tl_files.ai_label_legend">
+                <source>AI label</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabel.0">
+                <source>AI label</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabel.1">
+                <source>Marks the file as created or edited with AI. The label is shown everywhere the file is used in the frontend.</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelTypes.ai">
+                <source>AI</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelTypes.generated">
+                <source>AI generated</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelTypes.modified">
+                <source>AI modified</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyle.0">
+                <source>Label style</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyle.1">
+                <source>Leave empty to use the default style of the website.</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyles.black">
+                <source>Black</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyles.black_transparent">
+                <source>Black, transparent background</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyles.white">
+                <source>White</source>
+            </trans-unit>
+            <trans-unit id="tl_files.aiLabelStyles.white_transparent">
+                <source>White, transparent background</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
